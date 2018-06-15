@@ -1,14 +1,14 @@
-Project Phase Timeline 
+# Project Phase Timeline 
 
  
 
-Instructors Role 
+## Instructors Role 
 
 In lieu of an actual Product Owner or customer, the Instructor of the course will act as the Product Owner in that official capacity.  The instructor will be in charge of managing the project/Kanban board and ensuring each task is completed.  Other specific duties the instructor must perform will be noted periodically in this document. 
 
  
 
-Student Requirements 
+## Student Requirements 
 
 Students are required to attend the Daily Standup’s beginning in Week 2 either via virtual meeting or filling out the SCRUM Daily Standup Form provided by the instructor.  Additionally each student must attend the weekly retrospective meeting. Missing 10 consecutive days will cause an academic withdraw from the program. 
 
@@ -20,45 +20,39 @@ Additional student expectations can be found in Lesson 1 of the LMS course.
 
  
 
-Communication 
+## Communication 
 
-Slack & Zoom 
+### Slack & Zoom 
 
 Good communication within the team is vital to their success.  Each student should sign up for an http://exeterlms.zoom.us account which will allow virtual meetings and chat for the group.  In addition to Zoom a separate Slack channel has been provided which will serve the responses from the SCRUM daily stand up form. 
 
  
 
-Meetings 
+## Meetings 
 
-Daily Stand Ups 
+### Daily Stand Ups 
 
 There will be a daily stand up hosted by the SCRUM Master of that week.  The meeting can be initiated via either Zoom or the /appear command in Slack.  Each student should state the following: 
 
-What they did the day before. 
+* What they did the day before. 
 
-What they are going to do that day. 
+* What they are going to do that day. 
 
-Any obstacles preventing them from meeting their goal for that day. 
+* Any obstacles preventing them from meeting their goal for that day. 
 
 The SCRUM Master should facilitate a proposed solution for any obstacles stated by the student.  If no solution can be determined then the SCRUM Master should notify and discuss the issue with the instructor.  The SCRUM Master should also notify the instructor if a student did not attend or complete the SCRUM Daily Stand Up Form () on time. 
 
  
 
-Prior To Week 1 
-
-Mentors will ask students that are preparing for the project phase to provide a schedule so that instructors know how to pair up the students into appropriate groups.  Mentors will also provide the week 1 goals to the student and ensure the student understands how to create a Zoom meeting, where the Scrum Daily Standup Form is, and the expectation that the student participate in the Slack Channel daily to communicate what they are doing.  
-
- 
-
-Week 1 Goals 
+## Week 1 Goals 
 
 Each team member should join their respective Slack channel (instructor invite) 
 
-JavaScript: #group-project-js 
+* JavaScript: #group-project-js 
 
-C#: #group-project-csharp 
+* C#: #group-project-csharp 
 
-Java: #group-project-java 
+* Java: #group-project-java 
 
 (Instructor) Announcements should be set in the 109 LMS course that include the following: 
 
